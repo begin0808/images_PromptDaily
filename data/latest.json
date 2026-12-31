@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-30T01:51:10.642Z",
+  "scrapedAt": "2026-12-31T01:37:17.453Z",
   "sources": [
     {
       "source": {
@@ -12,17 +12,17 @@
       "items": [
         {
           "rank": 1,
-          "imageUrl": "https://img.prompthero.com/v1_657e03c19925995662541014a6/1080.webp",
-          "prompt": "Editorial Vivienne Tam photography of a gothic punk rebel Japanese [woman] with neon yellow and black tattoos and wielding a katana, [yellow and black], close up, in the style of anime art, expressive textural quality, photo-realistic techniques, vibrant colorful palette, hurufiyya, 32k uhd, fluid dynamic brushwork, realistic hyper-detailed portraits, sharp angles, hard-edged painting, ukiyo-e, I can’t believe how beautiful this is --ar 9:16 --style raw --niji 6",
-          "model": "AI Model",
-          "link": "https://prompthero.com/prompt/471d451d5c4-hero-10-editorial-vivienne-tam-photography-of-a-gothic-punk-rebel-japanese-woman-with-neon-yellow-and-black-tattoos-and-wielding-a"
+          "imageUrl": "https://img.prompthero.com/v1_6000dd6ef52287165c2a1f9a0c/1080.webp",
+          "prompt": "Create a new pose",
+          "model": "Flux",
+          "link": "https://prompthero.com/prompt/a90807dad3e-flux-flux-2-pro-create-a-new-pose"
         },
         {
           "rank": 2,
-          "imageUrl": "https://img.prompthero.com/v1_8cb1a9396eb5c21d035efc1742/1080.webp",
-          "prompt": "In vertical 9:16 format, extreme close-up, half of a human face and half of my pet's face are pressed tightly together, sharing the frame equally. Faces are very close to the camera, in intimate contact. Tight framing, one human eye + one cat eye centered, perfectly aligned and both in sharp focus with the same intimate framing. Frame tightly packed with faces, the background is barely visible. Focused on eyes, skin and fur. Soft natural or studio lighting emphasizes the realistic texture of skin and fur. Warm natural color, no filter. Ultra realistic, high detail, sharp focus, 4k professional photography Jatoly",
+          "imageUrl": "https://img.prompthero.com/v1_cd2d1366d11e3530be5cfa49e6/1080.webp",
+          "prompt": "a woman wearing pantyhose full body shot",
           "model": "AI Model",
-          "link": "https://prompthero.com/prompt/16d001a816a-wan-image-wan-image-27-in-vertical-916-format-extreme-close-up-half-of-a-human-face-and-half-of-my-pets-face-are-pressed"
+          "link": "https://prompthero.com/prompt/d046e148d95-grok-image-grok-imagine-image-2-a-woman-wearing-pantyhose-full-body-shot"
         }
       ]
     },
@@ -37,17 +37,10 @@
       "items": [
         {
           "rank": 1,
-          "imageUrl": "https://img.prompthero.com/yktjuihsozyxcetxc5hsasx2wed8/1080.webp",
-          "prompt": "photography, orange hue, korean woman model, solid orange backdrop, using a camera setup that mimics a large aperture, f/1.4 --ar 9:16 --style raw",
+          "imageUrl": "https://img.prompthero.com/54xz2e9g2xcdm3f28xc308ocfug4/1080.webp",
+          "prompt": "Black and white street photography of an attractive woman in leather jacket with headscarf sitting inside vintage convertible car, on the streets of London, shot by arriflex 35 BL Camera Canon K35 Prime Lenses --ar 1:2 --stylize 750",
           "model": "Midjourney",
-          "link": "https://prompthero.com/prompt/abb78caf579-midjourney-6-model-portrait"
-        },
-        {
-          "rank": 2,
-          "imageUrl": "https://img.prompthero.com/lapcjheub4irmicpdv5x8hykgs/1080.webp",
-          "prompt": "high resolution photography, front central profile, woman facing front, gaze to front, wearing a white turtleneck sweater, photographed entirely through thick vertically reeded architectural glass, vertical grooves running top to bottom across the entire frame, parallel vertical lines clearly visible, full-frame optical distortion dominating the image, acrylic glass in the foreground textured, realistic physical light refraction warping the profile of the face and upper body into vertical repetitions, subtle light softly radiating from the clothing and gently bleeding into the glass ridges, faint light scattering through the vertical grooves, low-key studio background in pale off-white tones, cool neutral lighting, restrained and minimal, realistic physics --ar 9:16 --raw --stylize 400",
-          "model": "Midjourney",
-          "link": "https://prompthero.com/prompt/400a20c3a87-midjourney-shatter-high-resolution-photography-front-central-profile-woman-facing-front-gaze-to-front-wearing-a-white-turtleneck-sweater-photographed-entirely-through"
+          "link": "https://prompthero.com/prompt/7e6790663a2-midjourney-6-black-and-white-street-photography-of-an-attractive-woman-in-leather-jacket-with-headscarf-sitting-inside-vintage-convertible-car-on"
         }
       ]
     },
@@ -59,15 +52,7 @@
         "icon": "🏛",
         "count": 1
       },
-      "items": [
-        {
-          "rank": 1,
-          "imageUrl": "https://img.prompthero.com/bzdmodwk6dnft5gnqgdta2jpnrg3/1080.webp",
-          "prompt": "futuristic tempura food, night, japanese, neon light, volumetric smoke, volumetric light, octane render, food commercial, Filmic",
-          "model": "Stable Diffusion",
-          "link": "https://prompthero.com/prompt/02bb5115ef4-stable-diffusion-15-futuristic-tempura-food-night-japanese-neon-light-volumetric-smoke-volumetric-light-octane-render-food-commercial-filmic"
-        }
-      ]
+      "items": []
     },
     {
       "source": {
@@ -80,10 +65,10 @@
       "items": [
         {
           "rank": 1,
-          "imageUrl": "https://img.prompthero.com/5jzlog0jqbnqr10oi6wnktn8apj2/1080.webp",
-          "prompt": "USM Haller Table shot in a professional photo studio, Fujifilm GFX 100S, GF 80mm f/1.7 lens, table's elegant simplicity and refined finish, in an environment that showcases the table's clean",
+          "imageUrl": "https://img.prompthero.com/1vi2e016rkyd3hx568853xv47xkp/1080.webp",
+          "prompt": "Winter Atmosphere Snowfall on the Mountains ~ Luxurious Living Room and Soft Jazz Music for Relax --s 250 --v 6.0",
           "model": "Midjourney",
-          "link": "https://prompthero.com/prompt/f98dc718162-midjourney-6-more-info-wwwgraytheorystudiocom-httpswwwinstagramcomspacemakergrayve-httpspromptbasecomprofilespacemakergrayve-usm-haller-table-shot-in-a-professional-photo-studio-fujifilm-gfx-100s-gf-80mm-f17-lens-tables-elegant-simplicity-and"
+          "link": "https://prompthero.com/prompt/b733e569ade-midjourney-6-winter-atmosphere-snowfall-on-the-mountains-luxurious-living-room-and-soft-jazz-music-for-relax-s-250-v-60"
         }
       ]
     },
